@@ -2,20 +2,13 @@ import { initializeApp, getApps, FirebaseApp } from "firebase/app";
 import { getPerformance, FirebasePerformance } from "firebase/performance";
 import { getAnalytics, isSupported, Analytics } from "firebase/analytics";
 
-// --- IMPORTANT ---
-// The following configuration is a placeholder.
-// You must replace it with your own Firebase project's configuration
-// to enable Firebase services in your application.
-// You can find your configuration in the Firebase console:
-// Project settings > General > Your apps > Firebase SDK snippet > Config
 const firebaseConfig = {
-  apiKey: "AIzaSy...your-api-key",
-  authDomain: "your-project-id.firebaseapp.com",
-  projectId: "your-project-id",
-  storageBucket: "your-project-id.appspot.com",
-  messagingSenderId: "your-sender-id",
-  appId: "your-app-id",
-  measurementId: "G-your-measurement-id"
+  "projectId": "studio-4986765876-8a500",
+  "appId": "1:454450987034:web:b863a3e01df38566d191a3",
+  "apiKey": "AIzaSyCqHcJ4jpcDZz5mwvoi1zHDJSKkCXh-kGI",
+  "authDomain": "studio-4986765876-8a500.firebaseapp.com",
+  "storageBucket": "studio-4986765876-8a500.appspot.com",
+  "messagingSenderId": "454450987034"
 };
 
 // Initialize Firebase
