@@ -25,6 +25,7 @@ export function Sidebar({ documents, selectedFile, onSelectFile }: SidebarProps)
               <li key={`${doc.name}-${index}`}>
                 <button
                   onClick={() => onSelectFile(doc)}
+                  data-fp-ignore="true"
                   className={cn(
                     "w-full text-left flex items-center gap-3 p-2 rounded-md transition-colors text-sm",
                     selectedFile?.name === doc.name && selectedFile?.isLocal === doc.isLocal
